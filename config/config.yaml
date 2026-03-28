@@ -1,0 +1,6 @@
+detector:
+  contamination: 0.05
+  window_size: 100
+alerter:
+  cooldown_seconds: 60
+  channel: console

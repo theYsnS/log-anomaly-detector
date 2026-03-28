@@ -1,0 +1,15 @@
+Mar 15 10:23:01 server1 sshd: Accepted publickey for admin
+Mar 15 10:23:05 server1 kernel: TCP connection established
+Mar 15 10:24:11 server1 nginx: GET /api/health 200
+Mar 15 10:25:33 server1 sshd: Failed password for root from 192.168.1.100
+Mar 15 10:25:34 server1 sshd: Failed password for root from 192.168.1.100
+Mar 15 10:25:35 server1 sshd: Failed password for root from 192.168.1.100
+Mar 15 10:25:36 server1 sshd: Failed password for admin from 192.168.1.100
+Mar 15 10:26:00 server1 kernel: Out of memory: Kill process 1234
+Mar 15 10:26:01 server1 nginx: GET /api/users 200
+Mar 15 10:27:15 server1 cron: Session opened for user root
+Mar 15 10:28:00 server1 nginx: POST /api/login 401 - timeout
+Mar 15 10:28:30 server1 kernel: segfault at 0000000000 error 4
+Mar 15 10:29:00 server1 nginx: GET /index.html 200
+Mar 15 10:30:00 server1 sshd: Connection closed by 10.0.0.5
+Mar 15 10:31:00 server1 nginx: GET /api/data 200
